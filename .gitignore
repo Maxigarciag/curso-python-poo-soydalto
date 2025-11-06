@@ -1,0 +1,17 @@
+# Archivos temporales y caché
+__pycache__/
+*.pyc
+*.pyo
+
+# Entornos virtuales
+venv/
+env/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Configuración personal
+*.env
+.idea/
+.vscode/
